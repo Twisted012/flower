@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lee's Garden of Blooms - Flower Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-image-container">
+            <img src="image/rose3.jpeg" alt="Beautiful Rose Bouquet" class="header-image">
+        </div>
+        <div class="header-overlay">
+            <h1 class="garden-name">🌸 Lee's Garden of Blooms 🌸</h1>
+            <p class="hero-tagline">Your Premier Destination for Fresh, Beautiful Flowers</p>
+            <p class="hero-description">
+                Welcome to our enchanted garden where every bloom tells a story. 
+                From romantic roses to cheerful sunflowers, we hand-select the finest 
+                flowers to brighten your special moments and everyday joy.
+            </p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <div id="cart-count">Cart: 0</div>
+        <button id="account-btn" class="account-btn">👤 Account</button>
+    </nav>
+
+    <div class="container">
+        <!-- Side Menu -->
+        <aside class="side-menu">
+            <div class="menu-header">
+                <h3>🌿 Flower Categories</h3>
+            </div>
+            <ul class="category-list">
+                <li><a href="#all" class="category-link active" data-category="all">All Flowers 🌸</a></li>
+                <li><a href="#roses" class="category-link" data-category="roses">Roses 🌹</a></li>
+                <li><a href="#tulips" class="category-link" data-category="tulips">Tulips 🌷</a></li>
+                <li><a href="#sunflowers" class="category-link" data-category="sunflowers">Sunflowers 🌻</a></li>
+                <li><a href="#lilies" class="category-link" data-category="lilies">Lilies 🌺</a></li>
+                <li><a href="#orchids" class="category-link" data-category="orchids">Orchids 🏵️</a></li>
+                <li><a href="#carnations" class="category-link" data-category="carnations">Carnations 🌼</a></li>
+                <li><a href="#bouquets" class="category-link" data-category="bouquets">Mixed Bouquets 💐</a></li>
+                <li><a href="#seasonal" class="category-link" data-category="seasonal">Seasonal Special 🍂</a></li>
+                <li><a href="#chronic" class="category-link chronic-link" data-category="chronic">Chronic 🌿</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+
+            <section id="products">
+                <h2 class="section-title">Our Beautiful Flowers</h2>
+                
+                <!-- Roses Category -->
+                <div class="category-section" data-category="roses">
+                    <h3 class="category-title">🌹 Roses</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/rose1.jpeg" alt="Red Rose Bouquet">
+                            <h3>Classic Red Rose Bouquet</h3>
+                            <p class="price">KES 2,999</p>
+                            <p class="description">Beautiful red roses perfect for anniversaries and special moments.</p>
+                            <button onclick="addToCart('Classic Red Rose Bouquet', 2999, 'rose-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose3.jpeg" alt="White Rose">
+                            <h3>Elegant White Rose</h3>
+                            <p class="price">KES 3,299</p>
+                            <p class="description">Pure white roses symbolizing purity and new beginnings.</p>
+                            <button onclick="addToCart('Elegant White Rose', 3299, 'rose-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose4.jpeg" alt="Pink Rose">
+                            <h3>Sweet Pink Rose</h3>
+                            <p class="price">KES 2,799</p>
+                            <p class="description">Soft pink roses expressing gratitude and admiration.</p>
+                            <button onclick="addToCart('Sweet Pink Rose', 2799, 'rose-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose5.jpeg" alt="Yellow Rose">
+                            <h3>Sunshine Yellow Rose</h3>
+                            <p class="price">KES 2,899</p>
+                            <p class="description">Bright yellow roses that bring joy and friendship.</p>
+                            <button onclick="addToCart('Sunshine Yellow Rose', 2899, 'rose-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tulips Category -->
+                <div class="category-section" data-category="tulips">
+                    <h3 class="category-title">🌷 Tulips</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/tulip1.jpeg" alt="Spring Tulip Garden">
+                            <h3>Spring Tulip Garden</h3>
+                            <p class="price">KES 3,249</p>
+                            <p class="description">Colorful tulips that bring the beauty of spring into any room.</p>
+                            <button onclick="addToCart('Spring Tulip Garden', 3249, 'tulip-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/tulip2.jpeg" alt="Yellow Tulip">
+                            <h3>Sunny Yellow Tulips</h3>
+                            <p class="price">KES 2,989</p>
+                            <p class="description">Bright yellow tulips that cheer up any space.</p>
+                            <button onclick="addToCart('Sunny Yellow Tulips', 2989, 'tulip-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/tulip3.jpeg" alt="Red Tulip">
+                            <h3>Passionate Red Tulips</h3>
+                            <p class="price">KES 3,379</p>
+                            <p class="description">Deep red tulips symbolizing true love and passion.</p>
+                            <button onclick="addToCart('Passionate Red Tulips', 3379, 'tulip-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/tulip4.jpeg" alt="Purple Tulip">
+                            <h3>Royal Purple Tulips</h3>
+                            <p class="price">KES 3,509</p>
+                            <p class="description">Elegant purple tulips with a touch of royalty.</p>
+                            <button onclick="addToCart('Royal Purple Tulips', 3509, 'tulip-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sunflowers Category -->
+                <div class="category-section" data-category="sunflowers">
+                    <h3 class="category-title">🌻 Sunflowers</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/sunflower1.jpeg" alt="Sunny Sunflower">
+                            <h3>Sunny Sunflower</h3>
+                            <p class="price">KES 2,599</p>
+                            <p class="description">Bright and cheerful sunflowers that light up any space.</p>
+                            <button onclick="addToCart('Sunny Sunflower', 2599, 'sunflower-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/sunflower2.jpeg" alt="Giant Sunflower">
+                            <h3>Giant Sunflower Bundle</h3>
+                            <p class="price">KES 3,249</p>
+                            <p class="description">Large, impressive sunflowers perfect for making a statement.</p>
+                            <button onclick="addToCart('Giant Sunflower Bundle', 3249, 'sunflower-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/sunflower3.jpeg" alt="Dwarf Sunflower">
+                            <h3>Dwarf Sunflower Mix</h3>
+                            <p class="price">KES 2,339</p>
+                            <p class="description">Compact dwarf sunflowers perfect for smaller arrangements.</p>
+                            <button onclick="addToCart('Dwarf Sunflower Mix', 2339, 'sunflower-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/sunflower4.jpeg" alt="Mammoth Sunflower">
+                            <h3>Mammoth Sunflower</h3>
+                            <p class="price">KES 3,899</p>
+                            <p class="description">Extra-large mammoth sunflowers that make a bold impression.</p>
+                            <button onclick="addToCart('Mammoth Sunflower', 3899, 'sunflower-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lilies Category -->
+                <div class="category-section" data-category="lilies">
+                    <h3 class="category-title">🌺 Lilies</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/lilies1.jpeg" alt="Elegant Lily">
+                            <h3>Elegant Lily Arrangement</h3>
+                            <p class="price">KES 4,549</p>
+                            <p class="description">Sophisticated lilies perfect for formal occasions and gifts.</p>
+                            <button onclick="addToCart('Elegant Lily Arrangement', 4549, 'lily-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/lilies2.jpeg" alt="Stargazer Lily">
+                            <h3>Stargazer Lily</h3>
+                            <p class="price">KES 4,939</p>
+                            <p class="description">Fragrant stargazer lilies with stunning pink and white petals.</p>
+                            <button onclick="addToCart('Stargazer Lily', 4939, 'lily-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/lilies3.jpeg" alt="Calla Lily">
+                            <h3>White Calla Lily</h3>
+                            <p class="price">KES 4,289</p>
+                            <p class="description">Graceful white calla lilies symbolizing purity and elegance.</p>
+                            <button onclick="addToCart('White Calla Lily', 4289, 'lily-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/lilies4.jpeg" alt="Asiatic Lily">
+                            <h3>Colorful Asiatic Lily</h3>
+                            <p class="price">KES 4,679</p>
+                            <p class="description">Vibrant asiatic lilies in a rainbow of colors.</p>
+                            <button onclick="addToCart('Colorful Asiatic Lily', 4679, 'lily-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orchids Category -->
+                <div class="category-section" data-category="orchids">
+                    <h3 class="category-title">🏵️ Orchids</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/orchid1.jpeg" alt="Luxury Orchid">
+                            <h3>Luxury Orchid</h3>
+                            <p class="price">KES 5,849</p>
+                            <p class="description">Exotic orchids that add a touch of elegance to any setting.</p>
+                            <button onclick="addToCart('Luxury Orchid', 5849, 'orchid-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/orchid2.jpeg" alt="Phalaenopsis Orchid">
+                            <h3>Phalaenopsis Orchid</h3>
+                            <p class="price">KES 6,499</p>
+                            <p class="description">Graceful phalaenopsis orchids that bloom for months.</p>
+                            <button onclick="addToCart('Phalaenopsis Orchid', 6499, 'orchid-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/orchid3.jpeg" alt="Dendrobium Orchid">
+                            <h3>Purple Dendrobium</h3>
+                            <p class="price">KES 5,589</p>
+                            <p class="description">Stunning purple dendrobium orchids with cascading blooms.</p>
+                            <button onclick="addToCart('Purple Dendrobium', 5589, 'orchid-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/orchid4.jpeg" alt="Cymbidium Orchid">
+                            <h3>Exotic Cymbidium</h3>
+                            <p class="price">KES 7,149</p>
+                            <p class="description">Rare cymbidium orchids with exotic patterns and colors.</p>
+                            <button onclick="addToCart('Exotic Cymbidium', 7149, 'orchid-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carnations Category -->
+                <div class="category-section" data-category="carnations">
+                    <h3 class="category-title">🌼 Carnations</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/tulip.jpeg" alt="Rainbow Carnation">
+                            <h3>Rainbow Carnation Mix</h3>
+                            <p class="price">KES 2,989</p>
+                            <p class="description">Vibrant carnations in a beautiful rainbow of colors.</p>
+                            <button onclick="addToCart('Rainbow Carnation Mix', 2989, 'carnation-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose6.jpeg" alt="Red Carnation">
+                            <h3>Classic Red Carnation</h3>
+                            <p class="price">KES 2,599</p>
+                            <p class="description">Traditional red carnations symbolizing love and admiration.</p>
+                            <button onclick="addToCart('Classic Red Carnation', 2599, 'carnation-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose7.jpeg" alt="White Carnation">
+                            <h3>Pure White Carnation</h3>
+                            <p class="price">KES 2,469</p>
+                            <p class="description">Delicate white carnations representing pure love and luck.</p>
+                            <button onclick="addToCart('Pure White Carnation', 2469, 'carnation-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/lilies.jpeg" alt="Pink Carnation">
+                            <h3>Sweet Pink Carnation</h3>
+                            <p class="price">KES 2,729</p>
+                            <p class="description">Soft pink carnations expressing gratitude and affection.</p>
+                            <button onclick="addToCart('Sweet Pink Carnation', 2729, 'carnation-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mixed Bouquets Category -->
+                <div class="category-section" data-category="bouquets">
+                    <h3 class="category-title">💐 Mixed Bouquets</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/rose1.jpeg" alt="Spring Bouquet">
+                            <h3>Spring Garden Bouquet</h3>
+                            <p class="price">KES 5,199</p>
+                            <p class="description">A delightful mix of seasonal spring flowers.</p>
+                            <button onclick="addToCart('Spring Garden Bouquet', 5199, 'bouquet-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose3.jpeg" alt="Summer Bouquet">
+                            <h3>Summer Paradise Bouquet</h3>
+                            <p class="price">KES 5,589</p>
+                            <p class="description">Vibrant summer flowers in full bloom.</p>
+                            <button onclick="addToCart('Summer Paradise Bouquet', 5589, 'bouquet-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose4.jpeg" alt="Romantic Bouquet">
+                            <h3>Romantic Rose Bouquet</h3>
+                            <p class="price">KES 5,979</p>
+                            <p class="description">Classic romantic mix of roses and complementary flowers.</p>
+                            <button onclick="addToCart('Romantic Rose Bouquet', 5979, 'bouquet-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose5.jpeg" alt="Wildflower Bouquet">
+                            <h3>Wildflower Meadow</h3>
+                            <p class="price">KES 5,069</p>
+                            <p class="description">Natural wildflower mix with rustic charm.</p>
+                            <button onclick="addToCart('Wildflower Meadow', 5069, 'bouquet-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seasonal Special Category -->
+                <div class="category-section" data-category="seasonal">
+                    <h3 class="category-title">🍂 Seasonal Special</h3>
+                    <div class="products">
+                        <div class="flower">
+                            <img src="image/sunflower.jpeg" alt="Autumn Arrangement">
+                            <h3>Autumn Harvest</h3>
+                            <p class="price">KES 5,979</p>
+                            <p class="description">Warm autumn colors with seasonal foliage.</p>
+                            <button onclick="addToCart('Autumn Harvest', 5979, 'seasonal-001')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/lilies.jpeg" alt="Winter Wonderland">
+                            <h3>Winter Wonderland</h3>
+                            <p class="price">KES 6,369</p>
+                            <p class="description">Elegant white and silver winter arrangement.</p>
+                            <button onclick="addToCart('Winter Wonderland', 6369, 'seasonal-002')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose6.jpeg" alt="Holiday Flowers">
+                            <h3>Holiday Cheer</h3>
+                            <p class="price">KES 6,889</p>
+                            <p class="description">Festive holiday flowers with red and green accents.</p>
+                            <button onclick="addToCart('Holiday Cheer', 6889, 'seasonal-003')">Add to Cart</button>
+                        </div>
+                        <div class="flower">
+                            <img src="image/rose7.jpeg" alt="Easter Bouquet">
+                            <h3>Easter Spring</h3>
+                            <p class="price">KES 5,459</p>
+                            <p class="description">Fresh pastel flowers perfect for Easter celebrations.</p>
+                            <button onclick="addToCart('Easter Spring', 5459, 'seasonal-004')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chronic Category (Hidden) -->
+                <div class="category-section" data-category="chronic" style="display: block;">
+                    <h3 class="category-title">🌿 Chronic Collection 🌿</h3>
+                    <div class="chronic-container">
+                        <!-- Meme Header -->
+                        <div class="meme-header">
+                            <img src="https://picsum.photos/seed/cannabis-leaves/400/200.jpg" alt="Cannabis Leaves" class="meme-image">
+                            <div class="meme-text">
+                                <h2>🌿 WELCOME TO THE GREEN ZONE 🌿</h2>
+                                <p>Nature's finest collection! 🍃</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Special Chronic Grid -->
+                        <div class="chronic-grid">
+                            <div class="chronic-item special">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/premium-cannabis-buds/200/200.jpg" alt="Premium Chronic" class="chronic-image">
+                                    <div class="chronic-badge">🔥 TOP SHELF</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>🌿 Premium Chronic</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐⭐ <span>(5/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Top-shelf premium chronic with exceptional quality and potency. This stuff will send you to the moon! 🚀</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$89.99</span>
+                                        <span class="thc-info">THC: 28%</span>
+                                    </div>
+                                    <button onclick="addToCart('Premium Chronic', 89.99, 'chronic-001')" class="chronic-btn">
+                                        🛒 ADD TO CART 🌿
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chronic-item special">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/exotic-cannabis-strain/200/200.jpg" alt="Exotic Strain" class="chronic-image">
+                                    <div class="chronic-badge">🌈 EXOTIC</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>🌈 Exotic Strain</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐⭐ <span>(5/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Rare exotic strain with unique flavor profile and effects. One hit and you're seeing unicorns! 🦄</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$99.99</span>
+                                        <span class="thc-info">THC: 32%</span>
+                                    </div>
+                                    <button onclick="addToCart('Exotic Strain', 99.99, 'chronic-002')" class="chronic-btn">
+                                        🛒 ADD TO CART 🌿
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chronic-item">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/hybrid-cannabis-flower/200/200.jpg" alt="Hybrid Blend" class="chronic-image">
+                                    <div class="chronic-badge">⚖️ BALANCED</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>⚖️ Hybrid Blend</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐ <span>(4/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Perfectly balanced hybrid blend for any occasion. Day or night, we don't judge! 😎</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$79.99</span>
+                                        <span class="thc-info">THC: 24%</span>
+                                    </div>
+                                    <button onclick="addToCart('Hybrid Blend', 79.99, 'chronic-003')" class="chronic-btn">
+                                        🛒 ADD TO CART 🌿
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chronic-item">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/indica-cannabis-plant/200/200.jpg" alt="Indica Dream" class="chronic-image">
+                                    <div class="chronic-badge">😴 SLEEPY</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>😴 Indica Dream</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐⭐ <span>(5/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Relaxing indica strain perfect for unwinding. Warning: May cause couch-lock and binge-watching! 🛋️</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$85.99</span>
+                                        <span class="thc-info">THC: 26%</span>
+                                    </div>
+                                    <button onclick="addToCart('Indica Dream', 85.99, 'chronic-004')" class="chronic-btn">
+                                        🛒 ADD TO CART 🌿
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chronic-item">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/sativa-cannabis-buds/200/200.jpg" alt="Sativa Energy" class="chronic-image">
+                                    <div class="chronic-badge">⚡ ENERGETIC</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>⚡ Sativa Energy</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐ <span>(4/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Uplifting sativa strain for creative energy. Perfect for cleaning the house at 3 AM! 🧹</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$87.99</span>
+                                        <span class="thc-info">THC: 25%</span>
+                                    </div>
+                                    <button onclick="addToCart('Sativa Energy', 87.99, 'chronic-005')" class="chronic-btn">
+                                        🛒 ADD TO CART 🌿
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chronic-item legendary">
+                                <div class="chronic-image-container">
+                                    <img src="https://picsum.photos/seed/legendary-cannabis-reserve/200/200.jpg" alt="Special Reserve" class="chronic-image">
+                                    <div class="chronic-badge legendary">👑 LEGENDARY</div>
+                                </div>
+                                <div class="chronic-info">
+                                    <h3>👑 Special Reserve</h3>
+                                    <div class="chronic-rating">
+                                        ⭐⭐⭐⭐⭐ <span>(6/5)</span>
+                                    </div>
+                                    <p class="chronic-desc">Limited edition special reserve for connoisseurs. This stuff is so good, your grandma will want some! 👵💨</p>
+                                    <div class="chronic-price">
+                                        <span class="price-tag">$129.99</span>
+                                        <span class="thc-info">THC: 35%</span>
+                                    </div>
+                                    <button onclick="addToCart('Special Reserve', 129.99, 'chronic-006')" class="chronic-btn legendary">
+                                        👑 ADD TO CART 👑
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Funny Footer -->
+                        <div class="chronic-footer">
+                            <p class="disclaimer">⚠️ For entertainment purposes only! Remember: Stay safe, stay hydrated, and always have snacks ready! 🍕</p>
+                            <div class="funny-quotes">
+                                <span>"Life is too short to smoke bad weed" 🌿</span>
+                                <span>"Just say yes to good vibes" ✨</span>
+                                <span>"In weed we trust" 🙏</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" style="margin-top: 60px;">
+            <h2 class="section-title">About Lee's Garden of Blooms</h2>
+            <p style="max-width: 800px; margin: 0 auto; color: #666; line-height: 1.8;">
+                Welcome to Lee's Garden of Blooms, your premier destination for fresh, beautiful flowers. 
+                We source the finest blooms from local gardens and international growers to bring you 
+                the highest quality arrangements for every occasion. Whether you're celebrating love, 
+                offering condolences, or simply brightening someone's day, our expert florists create 
+                stunning arrangements that speak from the heart.
+            </p>
+        </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Lee's Garden of Blooms. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="Pinterest">📌</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signin-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🌸 Welcome to Lee's Garden of Blooms</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <!-- Authentication Tabs -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="signin">Sign In</button>
+                    <button class="auth-tab" data-tab="signup">Create Account</button>
+                    <button class="auth-tab" data-tab="quick">Quick Access</button>
+                </div>
+                
+                <!-- User Profile Form (shown when signed in) -->
+                <div id="user-profile-form" class="auth-form" style="display: none;">
+                    <div class="user-profile">
+                        <div class="profile-header">
+                            <div class="profile-avatar">
+                                <span class="avatar-icon">👤</span>
+                            </div>
+                            <div class="profile-info">
+                                <h3 id="profile-name">Welcome Back!</h3>
+                                <p id="profile-email">user@example.com</p>
+                                <div class="profile-status">
+                                    <span class="status-indicator online"></span>
+                                    <span>Online</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">0</span>
+                                <span class="stat-label">Orders</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">0</span>
+                                <span class="stat-label">Wishlist</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">0</span>
+                                <span class="stat-label">Reviews</span>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-menu">
+                            <button class="profile-menu-item" id="my-orders-btn">
+                                <span class="menu-icon">📦</span>
+                                <span>My Orders</span>
+                                <span class="menu-arrow">→</span>
+                            </button>
+                            <button class="profile-menu-item" id="my-wishlist-btn">
+                                <span class="menu-icon">❤️</span>
+                                <span>My Wishlist</span>
+                                <span class="menu-arrow">→</span>
+                            </button>
+                            <button class="profile-menu-item" id="account-settings-btn">
+                                <span class="menu-icon">⚙️</span>
+                                <span>Account Settings</span>
+                                <span class="menu-arrow">→</span>
+                            </button>
+                            <button class="profile-menu-item" id="address-book-btn">
+                                <span class="menu-icon">📍</span>
+                                <span>Address Book</span>
+                                <span class="menu-arrow">→</span>
+                            </button>
+                            <button class="profile-menu-item" id="payment-methods-btn">
+                                <span class="menu-icon">💳</span>
+                                <span>Payment Methods</span>
+                                <span class="menu-arrow">→</span>
+                            </button>
+                        </div>
+                        
+                        <div class="profile-actions">
+                            <button class="profile-btn secondary" id="switch-account-btn">
+                                <span class="btn-icon">🔄</span>
+                                Switch Account
+                            </button>
+                            <button class="profile-btn danger" id="signout-btn">
+                                <span class="btn-icon">🚪</span>
+                                Sign Out
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sign In Form -->
+                <div id="signin-form" class="auth-form active">
+                    <div class="auth-methods">
+                        <!-- Social Auth First -->
+                        <div class="social-auth-grid">
+                            <button class="social-btn google">
+                                <span>🔍</span>
+                                <div class="social-text">
+                                    <strong>Google</strong>
+                                    <span>Continue with Google</span>
+                                </div>
+                            </button>
+                            <button class="social-btn facebook">
+                                <span>📘</span>
+                                <div class="social-text">
+                                    <strong>Facebook</strong>
+                                    <span>Continue with Facebook</span>
+                                </div>
+                            </button>
+                            <button class="social-btn apple">
+                                <span>🍎</span>
+                                <div class="social-text">
+                                    <strong>Apple</strong>
+                                    <span>Continue with Apple</span>
+                                </div>
+                            </button>
+                            <button class="social-btn microsoft">
+                                <span>🪟</span>
+                                <div class="social-text">
+                                    <strong>Microsoft</strong>
+                                    <span>Continue with Microsoft</span>
+                                </div>
+                            </button>
+                        </div>
+                        
+                        <div class="auth-divider">
+                            <span>OR SIGN IN WITH EMAIL</span>
+                        </div>
+                        
+                        <!-- Email Form -->
+                        <form id="signin-form-element">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="signin-email">Email Address</label>
+                                    <div class="input-group">
+                                        <span class="input-icon">📧</span>
+                                        <input type="email" id="signin-email" name="email" required placeholder="your@email.com">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="signin-password">Password</label>
+                                    <div class="input-group">
+                                        <span class="input-icon">🔒</span>
+                                        <input type="password" id="signin-password" name="password" required placeholder="Enter your password">
+                                        <button type="button" class="password-toggle">👁️</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="remember-me">
+                                    <span class="checkmark"></span>
+                                    <span>Remember me for 30 days</span>
+                                </label>
+                                <a href="#" class="forgot-password">Forgot password?</a>
+                            </div>
+                            <button type="submit" class="auth-btn primary">
+                                <span class="btn-icon">🌸</span>
+                                Sign In to Your Garden
+                            </button>
+                        </form>
+                        
+                        <!-- Alternative Methods -->
+                        <div class="alt-methods">
+                            <button class="alt-method-btn" id="magic-link-btn">
+                                <span>✨</span>
+                                <span>Send Magic Link</span>
+                            </button>
+                            <button class="alt-method-btn" id="otp-btn">
+                                <span>📱</span>
+                                <span>Sign in with OTP</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sign Up Form -->
+                <div id="signup-form" class="auth-form">
+                    <form id="signup-form-element">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-name">Full Name</label>
+                                <div class="input-group">
+                                    <span class="input-icon">👤</span>
+                                    <input type="text" id="signup-name" name="name" required placeholder="John Doe">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-email">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-icon">📧</span>
+                                    <input type="email" id="signup-email" name="email" required placeholder="your@email.com">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-phone">Phone Number (Optional)</label>
+                                <div class="input-group">
+                                    <span class="input-icon">📱</span>
+                                    <input type="tel" id="signup-phone" name="phone" placeholder="+1 (555) 123-4567">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-password">Password</label>
+                                <div class="input-group">
+                                    <span class="input-icon">🔒</span>
+                                    <input type="password" id="signup-password" name="password" required placeholder="Create a strong password">
+                                    <button type="button" class="password-toggle">👁️</button>
+                                </div>
+                                <div class="password-strength">
+                                    <div class="strength-bar"></div>
+                                    <span class="strength-text">Password strength</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-confirm">Confirm Password</label>
+                                <div class="input-group">
+                                    <span class="input-icon">🔒</span>
+                                    <input type="password" id="signup-confirm" name="confirm" required placeholder="Confirm your password">
+                                    <button type="button" class="password-toggle">👁️</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="agree-terms" required>
+                                <span class="checkmark"></span>
+                                <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter">
+                                <span class="checkmark"></span>
+                                <span>Send me flower deals and updates</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="auth-btn primary">
+                            <span class="btn-icon">🌸</span>
+                            Create Your Garden Account
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Quick Access Form -->
+                <div id="quick-form" class="auth-form">
+                    <div class="quick-access-options">
+                        <div class="quick-option">
+                            <div class="quick-icon">🔗</div>
+                            <div class="quick-content">
+                                <h4>Magic Link</h4>
+                                <p>Get a secure sign-in link sent to your email</p>
+                                <form id="magic-link-form">
+                                    <div class="input-group">
+                                        <span class="input-icon">📧</span>
+                                        <input type="email" id="magic-email" placeholder="your@email.com" required>
+                                    </div>
+                                    <button type="submit" class="quick-btn">Send Magic Link</button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <div class="quick-option">
+                            <div class="quick-icon">📱</div>
+                            <div class="quick-content">
+                                <h4>Phone OTP</h4>
+                                <p>Sign in with a one-time password sent to your phone</p>
+                                <form id="otp-form">
+                                    <div class="input-group">
+                                        <span class="input-icon">📱</span>
+                                        <input type="tel" id="otp-phone" placeholder="+1 (555) 123-4567" required>
+                                    </div>
+                                    <button type="submit" class="quick-btn">Send OTP</button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <div class="quick-option">
+                            <div class="quick-icon">🎯</div>
+                            <div class="quick-content">
+                                <h4>Guest Checkout</h4>
+                                <p>Continue shopping without creating an account</p>
+                                <button class="quick-btn guest-btn">Continue as Guest</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/cart.js"></script>
+    <script src="js/categories.js"></script>
+    
+    <!-- Debug script to check image loading -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded');
+            
+            // Check if images exist
+            const images = document.querySelectorAll('img');
+            images.forEach((img, index) => {
+                img.addEventListener('error', function() {
+                    console.error('Image failed to load:', img.src);
+                    img.style.border = '2px solid red';
+                    img.alt = 'FAILED: ' + img.alt;
+                });
+                img.addEventListener('load', function() {
+                    console.log('Image loaded successfully:', img.src);
+                });
+            });
+            
+            // Ensure chronic category is hidden on page load
+            const chronicLink = document.querySelector('.chronic-link');
+            const chronicSection = document.querySelector('[data-category="chronic"]');
+            
+            if (chronicLink) {
+                chronicLink.style.display = 'none';
+            }
+            
+            if (chronicSection) {
+                chronicSection.style.display = 'none';
+                chronicSection.classList.remove('active');
+            }
+            
+            // Enhanced Account Modal functionality
+            const accountBtn = document.getElementById('account-btn');
+            const signinModal = document.getElementById('signin-modal');
+            const modalContent = document.querySelector('.modal-content');
+            const modalHeader = document.querySelector('.modal-header');
+            const closeModal = document.querySelector('.close-modal');
+            const authTabs = document.querySelectorAll('.auth-tab');
+            const authForms = document.querySelectorAll('.auth-form');
+            
+            // Make modal draggable
+            let isDragging = false;
+            let currentX;
+            let currentY;
+            let initialX;
+            let initialY;
+            let xOffset = 0;
+            let yOffset = 0;
+            
+            function dragStart(e) {
+                if (e.type === "touchstart") {
+                    initialX = e.touches[0].clientX - xOffset;
+                    initialY = e.touches[0].clientY - yOffset;
+                } else {
+                    initialX = e.clientX - xOffset;
+                    initialY = e.clientY - yOffset;
+                }
+                
+                if (e.target === modalHeader || modalHeader.contains(e.target)) {
+                    isDragging = true;
+                    modalHeader.style.cursor = 'grabbing';
+                }
+            }
+            
+            function dragEnd(e) {
+                initialX = currentX;
+                initialY = currentY;
+                isDragging = false;
+                modalHeader.style.cursor = 'move';
+            }
+            
+            function drag(e) {
+                if (isDragging) {
+                    e.preventDefault();
+                    
+                    if (e.type === "touchmove") {
+                        currentX = e.touches[0].clientX - initialX;
+                        currentY = e.touches[0].clientY - initialY;
+                    } else {
+                        currentX = e.clientX - initialX;
+                        currentY = e.clientY - initialY;
+                    }
+                    
+                    xOffset = currentX;
+                    yOffset = currentY;
+                    
+                    // Apply transformation
+                    modalContent.style.transform = `translate(calc(-50% + ${currentX}px), calc(-50% + ${currentY}px))`;
+                }
+            }
+            
+            // Add drag event listeners
+            modalHeader.addEventListener('mousedown', dragStart);
+            document.addEventListener('mousemove', drag);
+            document.addEventListener('mouseup', dragEnd);
+            
+            // Touch events for mobile
+            modalHeader.addEventListener('touchstart', dragStart);
+            document.addEventListener('touchmove', drag);
+            document.addEventListener('touchend', dragEnd);
+            
+            // Open modal
+            accountBtn.addEventListener('click', function() {
+                signinModal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+                // Reset position when opening
+                xOffset = 0;
+                yOffset = 0;
+                modalContent.style.transform = 'translate(-50%, -50%)';
+            });
+            
+            // Close modal
+            closeModal.addEventListener('click', function() {
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Close modal when clicking outside (but not when dragging)
+            signinModal.addEventListener('click', function(event) {
+                if (event.target === signinModal && !isDragging) {
+                    signinModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+            
+            // Tab switching functionality
+            authTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const targetTab = this.getAttribute('data-tab');
+                    
+                    // Update active tab
+                    authTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Show corresponding form
+                    authForms.forEach(form => {
+                        form.classList.remove('active');
+                        if (form.id === targetTab + '-form') {
+                            form.classList.add('active');
+                        }
+                    });
+                });
+            });
+            
+            // Password toggle functionality
+            document.querySelectorAll('.password-toggle').forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const input = this.previousElementSibling;
+                    const type = input.getAttribute('type');
+                    
+                    if (type === 'password') {
+                        input.setAttribute('type', 'text');
+                        this.textContent = '🙈';
+                    } else {
+                        input.setAttribute('type', 'password');
+                        this.textContent = '👁️';
+                    }
+                });
+            });
+            
+            // Password strength indicator
+            const signupPassword = document.getElementById('signup-password');
+            if (signupPassword) {
+                signupPassword.addEventListener('input', function() {
+                    const password = this.value;
+                    const strengthBar = document.querySelector('.strength-bar');
+                    const strengthText = document.querySelector('.strength-text');
+                    
+                    let strength = 0;
+                    if (password.length >= 8) strength++;
+                    if (password.match(/[a-z]/) && password.match(/[A-Z]/)) strength++;
+                    if (password.match(/[0-9]/)) strength++;
+                    if (password.match(/[^a-zA-Z0-9]/)) strength++;
+                    
+                    const strengthPercent = (strength / 4) * 100;
+                    strengthBar.style.setProperty('--strength', strengthPercent + '%');
+                    
+                    // Update strength bar color
+                    let color = '#e0e0e0';
+                    let text = 'Password strength';
+                    
+                    if (strength === 1) {
+                        color = '#f44336';
+                        text = 'Weak password';
+                    } else if (strength === 2) {
+                        color = '#ff9800';
+                        text = 'Fair password';
+                    } else if (strength === 3) {
+                        color = '#4caf50';
+                        text = 'Good password';
+                    } else if (strength === 4) {
+                        color = '#2196f3';
+                        text = 'Strong password';
+                    }
+                    
+                    strengthBar.style.background = color;
+                    strengthText.textContent = text;
+                });
+            }
+            
+            // Handle sign in form submission
+            document.getElementById('signin-form-element').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('signin-email').value;
+                const password = document.getElementById('signin-password').value;
+                const rememberMe = document.getElementById('remember-me').checked;
+                
+                // Simple validation (in real app, this would be server-side)
+                if (email && password) {
+                    // Store user session
+                    const userData = {
+                        email: email,
+                        rememberMe: rememberMe,
+                        timestamp: new Date().toISOString()
+                    };
+                    
+                    if (rememberMe) {
+                        localStorage.setItem('userSession', JSON.stringify(userData));
+                    } else {
+                        sessionStorage.setItem('userSession', JSON.stringify(userData));
+                    }
+                    
+                    // Get user data
+                    const storedUserData = JSON.parse(localStorage.getItem('userData_' + email) || '{}');
+                    const displayName = storedUserData.name || email.split('@')[0];
+                    
+                    // Update UI
+                    accountBtn.textContent = '👤 ' + displayName;
+                    accountBtn.style.background = 'rgba(76, 175, 80, 0.3)';
+                    accountBtn.style.borderColor = 'rgba(76, 175, 80, 0.5)';
+                    
+                    // Update profile display
+                    updateProfileDisplay(displayName, email);
+                    showUserProfile();
+                    
+                    // Close modal
+                    signinModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    
+                    // Show success notification
+                    showNotification('🌸 Welcome back! You are now signed in.', 'success');
+                    
+                    // Reset form
+                    this.reset();
+                }
+            });
+            
+            // Handle sign up form submission
+            document.getElementById('signup-form-element').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('signup-name').value;
+                const email = document.getElementById('signup-email').value;
+                const password = document.getElementById('signup-password').value;
+                const confirm = document.getElementById('signup-confirm').value;
+                const agreeTerms = document.getElementById('agree-terms').checked;
+                
+                // Validation
+                if (password !== confirm) {
+                    showNotification('❌ Passwords do not match!', 'error');
+                    return;
+                }
+                
+                if (!agreeTerms) {
+                    showNotification('❌ Please agree to the Terms & Conditions', 'error');
+                    return;
+                }
+                
+                if (name && email && password) {
+                    // Store user data (in real app, this would be sent to server)
+                    const userData = {
+                        name: name,
+                        email: email,
+                        password: password, // In real app, this would be hashed
+                        createdAt: new Date().toISOString()
+                    };
+                    
+                    // Store in localStorage (in real app, this would be in database)
+                    localStorage.setItem('userData_' + email, JSON.stringify(userData));
+                    
+                    // Auto sign in after registration
+                    const sessionData = {
+                        email: email,
+                        rememberMe: true,
+                        timestamp: new Date().toISOString()
+                    };
+                    localStorage.setItem('userSession', JSON.stringify(sessionData));
+                    
+                    // Update UI
+                    accountBtn.textContent = '👤 ' + name;
+                    accountBtn.style.background = 'rgba(76, 175, 80, 0.3)';
+                    accountBtn.style.borderColor = 'rgba(76, 175, 80, 0.5)';
+                    
+                    // Close modal
+                    signinModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    
+                    // Show success notification
+                    showNotification('🌸 Account created successfully! Welcome to Lee\'s Garden of Blooms!', 'success');
+                    
+                    // Reset form
+                    this.reset();
+                }
+            });
+            
+            // Enhanced social login handlers
+            document.querySelectorAll('.social-btn.google').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    showNotification('🔍 Connecting to Google...', 'success');
+                    setTimeout(() => {
+                        showNotification('✅ Google authentication ready for integration', 'success');
+                    }, 1500);
+                });
+            });
+            
+            document.querySelectorAll('.social-btn.facebook').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    showNotification('📘 Connecting to Facebook...', 'success');
+                    setTimeout(() => {
+                        showNotification('✅ Facebook authentication ready for integration', 'success');
+                    }, 1500);
+                });
+            });
+            
+            document.querySelectorAll('.social-btn.apple').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    showNotification('🍎 Connecting to Apple...', 'success');
+                    setTimeout(() => {
+                        showNotification('✅ Apple authentication ready for integration', 'success');
+                    }, 1500);
+                });
+            });
+            
+            document.querySelectorAll('.social-btn.microsoft').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    showNotification('🪟 Connecting to Microsoft...', 'success');
+                    setTimeout(() => {
+                        showNotification('✅ Microsoft authentication ready for integration', 'success');
+                    }, 1500);
+                });
+            });
+            
+            // Alternative authentication methods
+            document.getElementById('magic-link-btn').addEventListener('click', function() {
+                showNotification('✨ Switching to Magic Link...', 'success');
+                document.querySelector('[data-tab="quick"]').click();
+            });
+            
+            document.getElementById('otp-btn').addEventListener('click', function() {
+                showNotification('� Switching to Phone OTP...', 'success');
+                document.querySelector('[data-tab="quick"]').click();
+            });
+            
+            // Magic link form handler
+            document.getElementById('magic-link-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('magic-email').value;
+                if (email) {
+                    showNotification('✨ Magic link sent to ' + email, 'success');
+                    this.reset();
+                }
+            });
+            
+            // OTP form handler
+            document.getElementById('otp-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const phone = document.getElementById('otp-phone').value;
+                if (phone) {
+                    showNotification('📱 OTP sent to ' + phone, 'success');
+                    this.reset();
+                }
+            });
+            
+            // Guest checkout handler
+            document.querySelector('.guest-btn').addEventListener('click', function() {
+                showNotification('🎯 Continuing as guest...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+                // Set guest session
+                const guestData = {
+                    isGuest: true,
+                    timestamp: new Date().toISOString()
+                };
+                sessionStorage.setItem('userSession', JSON.stringify(guestData));
+                accountBtn.textContent = '👤 Guest';
+                accountBtn.style.background = 'rgba(76, 175, 80, 0.3)';
+                accountBtn.style.borderColor = 'rgba(76, 175, 80, 0.5)';
+            });
+            
+            // Forgot password handler
+            document.querySelector('.forgot-password').addEventListener('click', function(e) {
+                e.preventDefault();
+                showNotification('📧 Password reset link would be sent to your email', 'success');
+            });
+            
+            // Check for existing session on page load
+            function checkExistingSession() {
+                const sessionData = localStorage.getItem('userSession') || sessionStorage.getItem('userSession');
+                if (sessionData) {
+                    const session = JSON.parse(sessionData);
+                    const userData = JSON.parse(localStorage.getItem('userData_' + session.email) || '{}');
+                    
+                    if (userData.name) {
+                        accountBtn.textContent = '👤 ' + userData.name;
+                        updateProfileDisplay(userData.name, session.email);
+                    } else {
+                        accountBtn.textContent = '👤 ' + session.email.split('@')[0];
+                        updateProfileDisplay(session.email.split('@')[0], session.email);
+                    }
+                    accountBtn.style.background = 'rgba(76, 175, 80, 0.3)';
+                    accountBtn.style.borderColor = 'rgba(76, 175, 80, 0.5)';
+                    
+                    // Show profile form instead of auth forms
+                    showUserProfile();
+                }
+            }
+            
+            // Update profile display with user data
+            function updateProfileDisplay(name, email) {
+                document.getElementById('profile-name').textContent = 'Welcome, ' + name + '!';
+                document.getElementById('profile-email').textContent = email;
+                
+                // Update profile stats (mock data for now)
+                updateProfileStats();
+            }
+            
+            // Update profile statistics
+            function updateProfileStats() {
+                // Mock data - in real app, this would come from database
+                const stats = {
+                    orders: Math.floor(Math.random() * 10),
+                    wishlist: Math.floor(Math.random() * 20),
+                    reviews: Math.floor(Math.random() * 5)
+                };
+                
+                document.querySelector('.stat-item:nth-child(1) .stat-number').textContent = stats.orders;
+                document.querySelector('.stat-item:nth-child(2) .stat-number').textContent = stats.wishlist;
+                document.querySelector('.stat-item:nth-child(3) .stat-number').textContent = stats.reviews;
+            }
+            
+            // Show user profile form
+            function showUserProfile() {
+                // Hide all auth forms
+                authForms.forEach(form => form.classList.remove('active'));
+                // Hide auth tabs
+                document.querySelector('.auth-tabs').style.display = 'none';
+                // Show profile form
+                document.getElementById('user-profile-form').style.display = 'block';
+                document.getElementById('user-profile-form').classList.add('active');
+            }
+            
+            // Show authentication forms
+            function showAuthForms() {
+                // Hide profile form
+                document.getElementById('user-profile-form').style.display = 'none';
+                document.getElementById('user-profile-form').classList.remove('active');
+                // Show auth tabs
+                document.querySelector('.auth-tabs').style.display = 'flex';
+                // Show signin form by default
+                document.getElementById('signin-form').style.display = 'block';
+                document.getElementById('signin-form').classList.add('active');
+            }
+            
+            checkExistingSession();
+
+            // Profile menu event handlers
+            document.getElementById('my-orders-btn').addEventListener('click', function() {
+                showNotification('📦 Opening your orders...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            document.getElementById('my-wishlist-btn').addEventListener('click', function() {
+                showNotification('❤️ Opening your wishlist...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            document.getElementById('account-settings-btn').addEventListener('click', function() {
+                showNotification('⚙️ Opening account settings...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            document.getElementById('address-book-btn').addEventListener('click', function() {
+                showNotification('📍 Opening address book...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            document.getElementById('payment-methods-btn').addEventListener('click', function() {
+                showNotification('💳 Opening payment methods...', 'success');
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Switch account button
+            document.getElementById('switch-account-btn').addEventListener('click', function() {
+                showNotification('🔄 Switching account...', 'success');
+                // Clear current session
+                localStorage.removeItem('userSession');
+                sessionStorage.removeItem('userSession');
+                
+                // Reset account button
+                accountBtn.textContent = '👤 Account';
+                accountBtn.style.background = '';
+                accountBtn.style.borderColor = '';
+                
+                // Show auth forms
+                showAuthForms();
+            });
+            
+            // Sign out button
+            document.getElementById('signout-btn').addEventListener('click', function() {
+                // Clear all session data
+                localStorage.removeItem('userSession');
+                sessionStorage.removeItem('userSession');
+                
+                // Reset account button
+                accountBtn.textContent = '👤 Account';
+                accountBtn.style.background = '';
+                accountBtn.style.borderColor = '';
+                
+                // Show auth forms
+                showAuthForms();
+                
+                // Close modal
+                signinModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+                
+                // Show success notification
+                showNotification('🚪 You have been signed out successfully.', 'success');
+            });
+
+            // Triple-click logo to reveal chronic category
+            let clickCount = 0;
+            let clickTimer = null;
+            
+            const logoImg = document.querySelector('header img');
+            
+            if (logoImg) {
+                logoImg.addEventListener('click', function() {
+                    clickCount++;
+                    
+                    if (clickTimer) {
+                        clearTimeout(clickTimer);
+                    }
+                    
+                    clickTimer = setTimeout(function() {
+                        clickCount = 0;
+                    }, 500);
+                    
+                    if (clickCount === 3) {
+                        revealChronicCategory();
+                        showNotification('🌿 Secret category unlocked!', 'success');
+                        clickCount = 0;
+                    }
+                });
+            }
+            
+            function revealChronicCategory() {
+                const chronicLink = document.querySelector('.chronic-link');
+                const chronicSection = document.querySelector('[data-category="chronic"]');
+                
+                if (chronicLink) {
+                    chronicLink.style.display = 'block';
+                    chronicLink.style.animation = 'fadeIn 0.5s ease';
+                }
+                
+                if (chronicSection) {
+                    chronicSection.style.display = 'block';
+                    chronicSection.classList.add('active');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
